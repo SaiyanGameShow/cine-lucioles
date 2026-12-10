@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="images/logo-icone.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Rechercher un film — Ciné Lucioles</title>
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  <header>
+    <nav aria-label="Navigation principale">
+      <div class="logo-bloc">
+        <a href="index.html" class="logo">
+          <img src="images/logo-icone.png" alt="" class="logo-icone" width="46" height="46" />
+          <span class="logo-texte">
+            <span class="logo-cine">Ciné</span>
+            <span class="logo-lucioles">Lucioles</span>
+          </span>
+        </a>
+        <p class="slogan"> cinéma </p>
+      </div>
+      <ul>
+        <li><a href="index.html"><span aria-hidden="true"></span> Tendances</a></li>
+        <li><a href="search.html" aria-current="page"><span aria-hidden="true"></span> Rechercher un film</a></li>
+      </ul>
+    </nav>
+    <div class="carte-info">
+      <p class="carte-info-titre">Ce soir au cinéma</p>
+      <p>Avengers Doomsday à 18h30 et 22h.</p>
+      <p>Tarif jeune : 5 €</p>
+    </div>
+  </header>
+  <main id="contenu">
+    <section class="page-header">
+      <h1>Rechercher un <span class="turquoise">film</span></h1>
+      <form id="formulaire-recherche" class="formulaire-recherche" role="search">
+        <label for="champ-recherche">Titre du film</label>
+        <input type="search" id="champ-recherche" name="recherche" placeholder="Ex : Inception, Dune, Spider-Man..." autocomplete="off" />
+      </form>
+
+      <p class="suggestions-titre">Besoin d'idées ?</p>
+      <ul class="suggestions">
+        <li><button type="button" class="suggestion">Inception</button></li>
+        <li><button type="button" class="suggestion">Dune</button></li>
+        <li><button type="button" class="suggestion">Batman</button></li>
+        <li><button type="button" class="suggestion">Star Wars</button></li>
+        <li><button type="button" class="suggestion">Avatar</button></li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <p id="message" class="message" aria-live="polite">Commence à taper pour voir apparaître des films.</p>
+      <h2 class="sr-only">Résultats de la recherche</h2>
+      <div id="resultats" class="grille-films"></div>
+      <div class="centre">
+        <button id="bouton-plus" type="button" class="bouton-principal" hidden>Charger plus de résultats</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-grille">
+      <div class="footer-bloc">
+        <p class="titre">Pages</p>
+        <ul>
+          <li><a href="index.html">Tendances</a></li>
+          <li><a href="search.html">Rechercher un film</a></li>
+        </ul>
+      </div>
+        <div class="footer-bloc">
+        <p class="titre">Horaires</p>
+        <p>Du lundi au dimanche,</p>
+        <p>ouvert de 10h30 à 1h</p>
+      </div>
+      <div class="footer-bloc">
+        <p class="titre">Nous trouver</p>
+        <p>40 rue du Docteur Roux,</p>
+        <p>75015 Paris</p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2026 Ciné Lucioles — Données fournies par <a href="https://www.omdbapi.com/">OMDb</a>.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>
