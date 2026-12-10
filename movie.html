@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/svg+xml" href="images/logo-icone.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <title>Détails du film — Ciné Lucioles</title>
+</head>
+<body>
+  <a href="#contenu" class="skip-link">Aller au contenu</a>
+  <header>
+    <nav aria-label="Navigation principale">
+      <div class="logo-bloc">
+        <a href="index.html" class="logo">
+          <img src="images/logo-icone.png" alt="" class="logo-icone" width="46" height="46" />
+          <span class="logo-texte">
+            <span class="logo-cine">Ciné</span>
+            <span class="logo-lucioles">Lucioles</span>
+          </span>
+        </a>
+        <p class="slogan">Le cinéma </p>
+      </div>
+      <ul>
+        <li><a href="index.html"><span aria-hidden="true"></span> Tendances</a></li>
+        <li><a href="search.html"><span aria-hidden="true"></span> Rechercher un film</a></li>
+      </ul>
+    </nav>
+    <div class="carte-info">
+      <p class="carte-info-titre">Ce soir au cinéma</p>
+      <p>Avengers Doomsday à 18h30 et 22h.</p>
+      <p>Tarif jeune : 5 €</p>
+    </div>
+  </header>
+  <main id="contenu">
+    <div class="fil-ariane"><a href="index.html">Accueil</a> / Détails du film</div>
+
+    <p id="message" class="message message-page" aria-live="polite">Chargement du film...</p>
+
+    <article id="fiche-film" class="fiche-film" hidden>
+      <img id="fond-film" class="fond-film" alt="" />
+      <div class="fiche-contenu">
+        <img id="affiche-film" class="affiche-film" alt="" />
+        <div class="fiche-infos">
+          <h1 id="titre-film"></h1>
+          <p class="infos-rapides"><span id="annee-film"></span> • <span id="duree-film"></span></p>
+          <ul id="genres-film" class="genres"></ul>
+
+          <h2>Résumé</h2>
+          <p id="resume-film"></p>
+
+          <h2>Distribution</h2>
+          <p id="acteurs-film"></p>
+
+          <h2>Notes</h2>
+          <ul id="notes-film" class="notes"></ul>
+
+          <p class="date-dvd">Sortie DVD : <strong id="dvd-film"></strong></p>
+          <a href="index.html" class="bouton-contour">&larr; Retour aux films</a>
+        </div>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <div class="footer-grille">
+      <div class="footer-bloc">
+        <p class="titre">Pages</p>
+        <ul>
+          <li><a href="index.html">Tendances</a></li>
+          <li><a href="search.html">Rechercher un film</a></li>
+        </ul>
+      </div>
+       <div class="footer-bloc">
+        <p class="titre">Horaires</p>
+        <p>Du lundi au dimanche,</p>
+        <p>ouvert de 10h30 à 1h</p>
+      </div>
+      <div class="footer-bloc">
+        <p class="titre">Nous trouver</p>
+        <p>40 rue du Docteur Roux,</p>
+        <p>75015 Paris</p>
+      </div>
+    </div>
+    <div class="footer-bas">
+      <p>© 2026 Ciné Lucioles — Données fournies par <a href="https://www.omdbapi.com/">OMDb</a>.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/movie.js"></script>
+</body>
+</html>
